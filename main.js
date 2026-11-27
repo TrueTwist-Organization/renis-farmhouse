@@ -412,7 +412,7 @@ function initPreloader() {
             'hero.png',
             'wooden-villa-2.png',
             'family_legacy.png',
-            'Whisk_56fa795bfeae0c0b07545f4dc143f6a8eg.png'
+            'location.png'
         ];
 
         let loadedCount = 0;
